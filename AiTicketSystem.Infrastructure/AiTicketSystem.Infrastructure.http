@@ -1,0 +1,6 @@
+@AiTicketSystem.Infrastructure_HostAddress = http://localhost:5186
+
+GET {{AiTicketSystem.Infrastructure_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
